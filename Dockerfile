@@ -49,5 +49,3 @@ RUN uv run --no-sync ./scripts/bootstrap --deploy ${UI_TGZ:+-t ${UI_TGZ}}
 FROM base
 COPY --from=build --chown=invenio:invenio ${WORKING_DIR}/src ${WORKING_DIR}/src
 COPY --from=build --chown=invenio:invenio ${INVENIO_INSTANCE_PATH}/static ${INVENIO_INSTANCE_PATH}/static
-
-ENTRYPOINT [ "bash", "-c"]
