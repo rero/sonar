@@ -4,6 +4,9 @@
 """Test API for deposits."""
 
 from invenio_accounts.testutils import login_user_via_view
+from invenio_search import current_search_client
+
+from sonar.modules.deposits.api import DepositSearch
 
 
 def test_create_document(app, db, project, client, deposit, submitter, subdivision, embargo_date):
@@ -166,3 +169,19 @@ def test_create_document(app, db, project, client, deposit, submitter, subdivisi
     document = deposit.create_document()
     assert document["subdivisions"][0] == submitter["subdivision"]
     assert document["masked"] == deposit["diffusion"]["masked"]
+
+
+def test_index_document(app, db, deposit):
+    """Index the linked document of a deposit without mapping its fields."""
+    document = deposit.create_document()
+    deposit.commit()
+    deposit.reindex()
+    db.session.commit()
+
+    # The whole document stays in the source, as the deposits list shows it.
+    source = DepositSearch().filter("term", pid=deposit["pid"]).execute()[0].to_dict()
+    assert source["document"]["pid"] == document["pid"]
+    assert source["document"]["_files"]
+
+    mapping = next(iter(current_search_client.indices.get_mapping(index="deposits").values()))
+    assert mapping["mappings"]["properties"]["document"]["properties"].keys() == {"$ref", "pid"}

@@ -377,8 +377,12 @@
       },
       "document": {
         "type": "object",
+        "dynamic": false,
         "properties": {
           "$ref": {
+            "type": "keyword"
+          },
+          "pid": {
             "type": "keyword"
           }
         }
