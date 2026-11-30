@@ -12,7 +12,7 @@ from invenio_stats.tasks import aggregate_events, process_events
 from jsonschema.exceptions import ValidationError
 
 from sonar.modules.deposits.api import DepositSearch
-from sonar.modules.documents.api import DocumentRecord
+from sonar.modules.documents.api import DocumentRecord, DocumentSearch
 
 
 def test_get_record_by_identifier(app, db, document):
@@ -55,6 +55,17 @@ def test_file_type_required(db, document_with_file):
     document_with_file["_files"][0].pop("type")
     with pytest.raises(ValidationError):
         document_with_file.commit()
+
+
+def test_index_large_file(db, document_with_file):
+    """Index a document with a file of more than 2 GiB."""
+    size = 3 * 1024**3
+    document_with_file["_files"][0]["size"] = size
+    document_with_file.commit()
+    db.session.commit()
+    document_with_file.reindex()
+
+    assert DocumentSearch().filter("term", _files__size=size).count() == 1
 
 
 def test_get_files_list(db, document, pdf_file):
