@@ -58,7 +58,7 @@ fi
 
 pip_audit_exceptions=""
 section "Check vulnerabilities:"
-# pytest 8.4.2   CVE-2025-71176 9.0.3
+# pytest 8.4.2   CVE-2025-71176 (PYSEC-2026-1845) 9.0.3
 add_exceptions "CVE-2025-71176"
 PIPAPI_PYTHON_LOCATION=$(which python) pip-audit ${pip_audit_exceptions}
 
