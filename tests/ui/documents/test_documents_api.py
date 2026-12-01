@@ -5,12 +5,14 @@
 
 from copy import deepcopy
 
+import pytest
 from flask import url_for
 from invenio_search import current_search
 from invenio_stats.tasks import aggregate_events, process_events
+from jsonschema.exceptions import ValidationError
 
 from sonar.modules.deposits.api import DepositSearch
-from sonar.modules.documents.api import DocumentRecord
+from sonar.modules.documents.api import DocumentRecord, DocumentSearch
 
 
 def test_get_record_by_identifier(app, db, document):
@@ -48,6 +50,24 @@ def test_get_next_file_order(db, document_with_file, document):
     assert document.get_next_file_order() == 1
 
 
+def test_file_type_required(db, document_with_file):
+    """Test that a document file without type is rejected."""
+    document_with_file["_files"][0].pop("type")
+    with pytest.raises(ValidationError):
+        document_with_file.commit()
+
+
+def test_index_large_file(db, document_with_file):
+    """Index a document with a file of more than 2 GiB."""
+    size = 3 * 1024**3
+    document_with_file["_files"][0]["size"] = size
+    document_with_file.commit()
+    db.session.commit()
+    document_with_file.reindex()
+
+    assert DocumentSearch().filter("term", _files__size=size).count() == 1
+
+
 def test_get_files_list(db, document, pdf_file):
     """Test getting the list of files, filtered and orderd."""
     document.add_file(b"file 1", "test1.pdf", order=2)
@@ -69,6 +89,24 @@ def test_get_documents_by_project(db, project, document):
     documents = DocumentRecord.get_documents_by_project(project.id)
     assert documents[0]["pid"] == document["pid"]
     assert documents[0]["permalink"] == "https://n2t.net/ark:/99999/ffk32"
+
+
+def test_get_permanent_link(db, organisation, document):
+    """Test the permanent link points to the view of the document's organisation."""
+    pid = document["pid"]
+
+    def update_organisation(data):
+        organisation.update(data)
+        organisation.commit()
+        db.session.commit()
+        return DocumentRecord.get_permanent_link("https://sonar.rero.ch/", pid, ignore_ark=True)
+
+    assert update_organisation({"isShared": True}) == f"https://sonar.rero.ch/org/documents/{pid}"
+    assert update_organisation({"isShared": False}) == f"https://sonar.rero.ch/global/documents/{pid}"
+    assert (
+        update_organisation({"isDedicated": True, "serverName": "org.domain.com"})
+        == f"https://org.domain.com/org/documents/{pid}"
+    )
 
 
 def test_is_open_access(db, document, embargo_date):

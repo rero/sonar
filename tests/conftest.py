@@ -3,20 +3,25 @@
 
 """Common pytest fixtures and plugins."""
 
+import atexit
 import copy
 import os
 import shutil
 import sys
 import tempfile
-from datetime import date
+from datetime import UTC, date, datetime, timedelta
 from io import BytesIO
 from os.path import dirname, join
 from types import SimpleNamespace
 from unittest import mock
 
+import dotenv
 import pytest
 import requests_mock
-from dotenv import load_dotenv
+from cryptography import x509
+from cryptography.hazmat.primitives import hashes, serialization
+from cryptography.hazmat.primitives.asymmetric import rsa
+from cryptography.x509.oid import NameOID
 from flask_principal import ActionNeed
 from flask_security.utils import hash_password
 from invenio_access.models import ActionUsers, Role
@@ -34,6 +39,28 @@ from sonar.modules.organisations.api import OrganisationRecord
 from sonar.modules.subdivisions.api import Record as SubdivisionRecord
 from sonar.modules.users.api import UserRecord
 from sonar.proxies import sonar
+
+#: The tests ignore `.env`: its `INVENIO_*` variables would override the settings of the tests and send a run to the
+#: development stack. Those it names are removed from the environment, and `load_dotenv`, which `sonar.celery` and
+#: the Flask CLI call, does nothing.
+DOTENV = dotenv.dotenv_values()
+STATIC_FOLDER = os.environ.get("INVENIO_STATIC_FOLDER") or DOTENV.get("INVENIO_STATIC_FOLDER")
+DEV_INSTANCE_PATH = os.environ.get("INVENIO_INSTANCE_PATH") or DOTENV.get("INVENIO_INSTANCE_PATH")
+for key in DOTENV:
+    if key.startswith("INVENIO_"):
+        os.environ.pop(key, None)
+dotenv.load_dotenv = lambda *args, **kwargs: False
+
+#: Instance folder of a test run, empty, so that no application reads the `invenio.cfg` of the development instance.
+#: The static files are still read from the development instance. `TEST_INSTANCE_PATH` overrides the folder.
+os.environ["INVENIO_STATIC_FOLDER"] = STATIC_FOLDER or join(
+    DEV_INSTANCE_PATH or join(sys.prefix, "var/instance"), "static"
+)
+INSTANCE_PATH = os.environ.get("TEST_INSTANCE_PATH") or tempfile.mkdtemp(prefix="sonar-tests-")
+os.makedirs(INSTANCE_PATH, exist_ok=True)
+os.environ["INVENIO_INSTANCE_PATH"] = INSTANCE_PATH
+if not os.environ.get("TEST_INSTANCE_PATH"):
+    atexit.register(shutil.rmtree, INSTANCE_PATH, ignore_errors=True)
 
 
 # # Needed if tests working with SQLite
@@ -102,41 +129,59 @@ def search(appctx):
 
 @pytest.fixture(scope="module")
 def instance_path():
-    """Temporary instance path.
+    """Instance folder of the test run."""
+    return INSTANCE_PATH
 
-    Scope: module
 
-    This fixture creates a temporary directory if the
-    environment variable ``INVENIO_INSTANCE_PATH`` is not be set.
-    This directory is then automatically removed.
+@pytest.fixture(scope="session")
+def saml_certificates(tmp_path_factory):
+    """Generate the SAML certificates needed by the tests.
+
+    Certificates are only read and formatted, never used to validate a real
+    signature, so ephemeral ones are enough and no key material has to be
+    versioned.
     """
-    # load .env, .flaskenv
-    load_dotenv()
-    invenio_instance_path = os.environ.get("INVENIO_INSTANCE_PATH")
-    invenio_static_folder = os.environ.get("INVENIO_STATIC_FOLDER")
-    path = invenio_instance_path
-    # static folder
-    if not invenio_static_folder:
-        if invenio_instance_path:
-            os.environ["INVENIO_STATIC_FOLDER"] = os.path.join(invenio_instance_path, "static")
-        else:
-            os.environ["INVENIO_STATIC_FOLDER"] = os.path.join(sys.prefix, "var/instance/static")
-    # instance path
-    if not path:
-        path = tempfile.mkdtemp()
-        os.environ["INVENIO_INSTANCE_PATH"] = path
-    yield path
-    # clean static folder variable
-    if not invenio_static_folder:
-        os.environ.pop("INVENIO_STATIC_FOLDER", None)
-    # clean instance path variable and remove temp dir
-    if not invenio_instance_path:
-        os.environ.pop("INVENIO_INSTANCE_PATH", None)
-        shutil.rmtree(path)
+    path = tmp_path_factory.mktemp("saml")
+
+    def create_certificate(common_name):
+        """Create a self signed certificate and its private key."""
+        key = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+        name = x509.Name([x509.NameAttribute(NameOID.COMMON_NAME, common_name)])
+        certificate = (
+            x509.CertificateBuilder()
+            .subject_name(name)
+            .issuer_name(name)
+            .public_key(key.public_key())
+            .serial_number(x509.random_serial_number())
+            .not_valid_before(datetime.now(UTC))
+            .not_valid_after(datetime.now(UTC) + timedelta(days=1))
+            .sign(key, hashes.SHA256())
+        )
+        return key, certificate
+
+    key, certificate = create_certificate("sonar.ch")
+    (path / "sp.pem").write_bytes(certificate.public_bytes(serialization.Encoding.PEM))
+    (path / "sp.key").write_bytes(
+        key.private_bytes(
+            serialization.Encoding.PEM,
+            serialization.PrivateFormat.PKCS8,
+            serialization.NoEncryption(),
+        )
+    )
+
+    # Named after the "idp" identity provider key configured below.
+    _, idp_certificate = create_certificate("idp.com")
+    (path / "idp.crt").write_bytes(idp_certificate.public_bytes(serialization.Encoding.PEM))
+
+    return SimpleNamespace(
+        path=str(path),
+        certificate=str(path / "sp.pem"),
+        private_key=str(path / "sp.key"),
+    )
 
 
 @pytest.fixture(scope="module", autouse=True)
-def app_config(app_config):
+def app_config(app_config, saml_certificates):
     """Define configuration for module."""
     help_test_dir = join(dirname(__file__), "data", "help")
 
@@ -144,9 +189,13 @@ def app_config(app_config):
         "strict": True,
         "debug": True,
         "entity_id": "entity_id",
-        "x509cert": "./docker/nginx/sp.pem",
-        "private_key": "./docker/nginx/sp.key",
+        "x509cert": saml_certificates.certificate,
+        "private_key": saml_certificates.private_key,
     }
+    # The extension overwrites the two keys above with these values.
+    app_config["SHIBBOLETH_SERVICE_PROVIDER_CERTIFICATE"] = saml_certificates.certificate
+    app_config["SHIBBOLETH_SERVICE_PROVIDER_PRIVATE_KEY"] = saml_certificates.private_key
+    app_config["SHIBBOLETH_IDENTITY_PROVIDERS_CERTIFICATES_PATH"] = saml_certificates.path
 
     app_config["SHIBBOLETH_IDENTITY_PROVIDERS"] = {
         "idp": {
@@ -183,7 +232,7 @@ def app_config(app_config):
     app_config["CELERY_RESULT_BACKEND"] = "redis://localhost:6379/2"
     app_config["PDF_EXTRACTOR_GROBID_PORT"] = "8070"
     app_config["RATELIMIT_STORAGE_URI"] = "redis://localhost:6379/3"
-    app_config["SEARCH_ELASTIC_HOSTS"] = ["localhost:9200"]
+    app_config["SEARCH_HOSTS"] = ["localhost:9200"]
     app_config["SONAR_APP_DEFAULT_ORGANISATION"] = "global"
     app_config["SONAR_APP_SERVER_NAME"] = "sonar.rero.ch"
     app_config["SONAR_APP_URN_DNB_BASE_URL"] = "https://api.nbn-resolving.org/sandbox/v2"
