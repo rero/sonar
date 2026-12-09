@@ -42,8 +42,7 @@ dependencies = [
     "invenio-theme>=4.0.0",
     # Invenio auth bundle
     "invenio-access>=4.0.0",
-    # 10.0 ships its webpack bundle for the semantic-ui theme only
-    "invenio-accounts>=6.0.0,<10.0.0",
+    "invenio-accounts>=6.0.0",
     "invenio-userprofiles>=4.1.0",
     "invenio-oauth2server>=3.0.0",
     "invenio-oauthclient>=5.0.0",
