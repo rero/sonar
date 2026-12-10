@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: SONAR 1.11.0\n"
 "Report-Msgid-Bugs-To: software@rero.ch\n"
-"POT-Creation-Date: 2026-09-08 06:59+0000\n"
-"PO-Revision-Date: 2026-08-15 08:51+0000\n"
+"POT-Creation-Date: 2026-12-01 18:47+0000\n"
+"PO-Revision-Date: 2026-09-29 09:51+0000\n"
 "Last-Translator: Pascal Repond <pascal.repond@rero.ch>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/rero_plus/sonar/"
 "fr/>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.10.dev0\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: sonar/jsonschemas/common/masked-v1.0.0.json:9
@@ -42,12 +42,12 @@ msgstr "Abandonné"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:823
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:839
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:729
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:730
 msgid "Abstract"
 msgstr "Résumé"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:820
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:725
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:726
 msgid "Abstracts"
 msgstr "Résumés"
 
@@ -64,11 +64,11 @@ msgid "Accompanying material"
 msgstr "Matériel d'accompagnement"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:956
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:663
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:664
 msgid "Accompanying material of the resource, i.e. maps."
 msgstr "Matériel d'accompagnement, par ex. plans."
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:935
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:936
 msgid "Acquisition terms"
 msgstr "Modalités d'acquisition"
 
@@ -79,7 +79,7 @@ msgstr "Action"
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:664
 msgid "Actor"
-msgstr "Acteurs·trices"
+msgstr "Acteur·trice"
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:659
 msgid "Actor involved"
@@ -90,7 +90,7 @@ msgid "Add a new project"
 msgstr "Ajouter un nouveau projet"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:955
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:662
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:663
 msgid "Additional materials"
 msgstr "Matériel supplémentaire"
 
@@ -100,14 +100,14 @@ msgid "Administration"
 msgstr "Administration"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1207
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1569
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1570
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:223
 msgid "Affiliation"
 msgstr "Affiliation"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1427
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1593
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1660
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1428
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1594
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1661
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:175
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:324
 msgid "Agent"
@@ -157,7 +157,7 @@ msgstr ""
 "Doit contenir au moins 3 caractères (uniquement des minuscules ou des "
 "underscores)."
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1875
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1876
 msgid "Author or editor"
 msgstr "Auteur ou éditeur"
 
@@ -176,7 +176,7 @@ msgstr "Retour à SONAR"
 
 #: sonar/modules/documents/templates/documents/_citation.html:47
 msgid "Be sure to check the citation before using it"
-msgstr "Vérifiez la référence avant de l'utiliser"
+msgstr "Vérifier la référence avant de l'utiliser"
 
 #: sonar/templates/security/email/reset_instructions.html:15
 #: sonar/templates/security/email/reset_notice.html:10
@@ -275,16 +275,16 @@ msgid "City"
 msgstr "Ville"
 
 #: sonar/jsonschemas/common/classification-v1.0.0.json:2
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1235
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1236
 #: sonar/modules/documents/templates/documents/record.html:317
 msgid "Classification"
 msgstr "Classification"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1289
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1290
 msgid "Classification portion"
 msgstr "Indice de classification"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1231
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1232
 msgid "Classifications"
 msgstr "Classifications"
 
@@ -315,8 +315,8 @@ msgstr "Collection"
 #: sonar/modules/collections/jsonschemas/collections/collection-v1.0.0.json:4
 #: sonar/modules/collections/templates/collections/index.html:7
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:786
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1190
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1194
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1191
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1195
 #: sonar/modules/documents/templates/documents/record.html:235
 msgid "Collections"
 msgstr "Collections"
@@ -338,7 +338,7 @@ msgstr "Entreprise"
 msgid "Completed"
 msgstr "Complété"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2063
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2064
 msgid ""
 "Conditions under which the publisher, distributor, etc., will normally "
 "supply a resource, e.g., price of a resource."
@@ -359,7 +359,7 @@ msgid "Contact"
 msgstr "Contact"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:578
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1774
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1775
 msgid "Contained in or submitted to (journal, book, proceedings)"
 msgstr "Contenu dans ou soumis à (revue, livre, actes)"
 
@@ -368,21 +368,21 @@ msgid "Content"
 msgstr "Contenu"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:943
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1321
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1322
 msgid "Content note"
 msgstr "Note de contenu"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:939
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1317
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1318
 msgid "Content notes"
 msgstr "Notes de contenu"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1418
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1871
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1419
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1872
 msgid "Contribution"
 msgstr "Contribution"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1414
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1415
 msgid "Contributions"
 msgstr "Contributions"
 
@@ -394,12 +394,12 @@ msgstr "Contributeur"
 msgid "Contributors"
 msgstr "Contributeurs"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2424
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2425
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:232
 msgid "Controlled affiliation"
 msgstr "Affiliation contrôlée"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2421
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2422
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:228
 msgid "Controlled affiliations"
 msgstr "Affiliations contrôlées"
@@ -426,45 +426,45 @@ msgid "Current status of the record in the validation process."
 msgstr "Statut actuel de la ressource dans le processus de validation."
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1051
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2198
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2199
 msgid "Custom field 1"
 msgstr "Champ personnalisé 1"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1072
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2227
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2228
 msgid "Custom field 2"
 msgstr "Champ personnalisé 2"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1093
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2256
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2257
 msgid "Custom field 3"
 msgstr "Champ personnalisé 3"
 
 #: sonar/jsonschemas/common/validation-v1.0.0.json:63
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:260
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:909
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:519
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1354
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1708
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:520
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1355
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1709
 msgid "Date"
 msgstr "Date"
 
 #: sonar/modules/users/jsonschemas/users/user-v1.0.0.json:43
 msgid "Date in yyyy-mm-dd format, ex: 1970-01-01"
-msgstr "Date selon le format YYYY-MM-JJ, ex : 1970-01-01"
+msgstr "Date selon le format AAAA-MM-JJ, ex : 1970-01-01"
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:159
 msgid "Date of approval by the Team Leader"
 msgstr "Date d'approbation par le·la responsable d'équipe"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1270
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1529
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1530
 #: sonar/modules/users/jsonschemas/users/user-v1.0.0.json:42
 msgid "Date of birth"
 msgstr "Date de naissance"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1275
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1541
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1542
 msgid "Date of death"
 msgstr "Date de décès"
 
@@ -492,7 +492,7 @@ msgid "Dear user"
 msgstr "Chère utilisatrice ou cher utilisateur"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:894
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1339
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1340
 msgid "Degree"
 msgstr "Diplôme"
 
@@ -531,7 +531,7 @@ msgid "Descriptions"
 msgstr "Descriptions"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:983
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:414
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:415
 msgid "Designation"
 msgstr "Désignation"
 
@@ -552,7 +552,7 @@ msgid "Director, head of establishment"
 msgstr "Directeur·trice, responsable d'établissement"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:889
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1334
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1335
 msgid "Dissertation"
 msgstr "Thèse"
 
@@ -571,14 +571,14 @@ msgstr "Doctorat soutenu par la HEP-VS"
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:594
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1440
 #: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:3
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1064
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1132
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1778
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1831
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1065
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1133
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1779
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1832
 msgid "Document"
 msgstr "Document"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:230
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:231
 msgid "Document ID"
 msgstr "Identifiant du document"
 
@@ -602,7 +602,7 @@ msgstr "Champ personnalisé du document 3"
 msgid "Document date"
 msgstr "Date du document"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1050
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1051
 msgid "Document is harvested or not, will disable record edition or similar."
 msgstr "Document moissonné ou non ; ceci désactive l'édition de la notice."
 
@@ -610,7 +610,7 @@ msgstr "Document moissonné ou non ; ceci désactive l'édition de la notice."
 msgid "Document type"
 msgstr "Type de document"
 
-#: sonar/modules/documents/templates/documents/record.html:485
+#: sonar/modules/documents/templates/documents/record.html:484
 msgid "Document views"
 msgstr "Vues du document"
 
@@ -631,7 +631,7 @@ msgid "E-mail"
 msgstr "E-mail"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:978
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:409
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:410
 msgid "Edition"
 msgstr "Édition"
 
@@ -664,7 +664,7 @@ msgstr "Émotions, apprentissage et bien-être à l'école"
 msgid "End date"
 msgstr "Date de fin"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:583
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:584
 msgid "End date of publication"
 msgstr "Date 2"
 
@@ -707,13 +707,13 @@ msgstr "Exemple : 10, 22-24…"
 msgid "Example: 1111-2222-3333-4444"
 msgstr "Exemple : 1111-2222-3333-4444"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:577
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:593
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:578
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:594
 msgid "Example: 2019 or 2019-01-01"
 msgstr "Exemple : 2019 ou 2019-01-01"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:915
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1360
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1361
 msgid "Example: 2019 or 2019-05-05"
 msgstr "Exemple : 2019 ou 2019-05-05"
 
@@ -743,30 +743,30 @@ msgid "Example: John"
 msgstr "Exemple : John"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1195
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1452
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1881
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1453
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1882
 msgid "Example: Muller, Hans"
 msgstr "Exemple : Muller, Hans"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:759
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1098
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1099
 msgid "Example: Published version"
 msgstr "Exemple : Version publiée"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1137
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1166
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1167
 msgid "Example: Research dataset"
 msgstr "Exemple : Set de données de recherche"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:772
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1150
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1081
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1149
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1082
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1150
 msgid "Example: https://www.rero.ch"
 msgstr "Exemple : https://www.rero.ch"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:636
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1825
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1826
 msgid "Examples: 135, 5-27, \\u2026"
 msgstr "Exemples : 135, 5-27, …"
 
@@ -783,12 +783,12 @@ msgid "Export to…"
 msgstr "Exporter vers…"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:949
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:618
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:619
 msgid "Extent"
 msgstr "Importance matérielle"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:950
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:619
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:620
 msgid "Extent of the resource, i.e. the number of pages or volumes."
 msgstr "Importance matérielle, par ex. nombre de pages ou de volumes."
 
@@ -824,7 +824,7 @@ msgstr "Fichier"
 msgid "File UUID"
 msgstr "UUID du fichier"
 
-#: sonar/modules/documents/templates/documents/record.html:486
+#: sonar/modules/documents/templates/documents/record.html:485
 #: sonar/theme/templates/sonar/macros/macro.html:38
 msgid "File downloads"
 msgstr "Téléchargements du fichier"
@@ -870,12 +870,12 @@ msgstr "Pieds de page"
 msgid "Force external URL"
 msgstr "Forcer l'URL externe"
 
-#: sonar/theme/templates/sonar/accounts/login.html:40
+#: sonar/theme/templates/sonar/accounts/login.html:42
 msgid "Forgot password?"
 msgstr "Vous avez oublié votre mot de passe ?"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:966
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:649
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:650
 msgid "Format"
 msgstr "Format"
 
@@ -884,12 +884,12 @@ msgid "Format is not valid: YYYY."
 msgstr "Doit être au format suivant : AAAA."
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:962
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:645
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:646
 msgid "Format of the resource, i.e. dimensions in cm."
 msgstr "Format, par ex. dimensions en cm."
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:961
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:644
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:645
 msgid "Formats"
 msgstr "Formats"
 
@@ -948,7 +948,7 @@ msgid "Gold"
 msgstr "Gold"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:904
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1349
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1350
 msgid "Granting institution"
 msgstr "Institution qui délivre le titre"
 
@@ -976,7 +976,7 @@ msgstr "HES-SO Valais-Wallis"
 msgid "Harvard (12th edition)"
 msgstr "Harvard (12e édition)"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1049
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1050
 msgid "Harvested"
 msgstr "Moissonné"
 
@@ -990,7 +990,7 @@ msgid "Help"
 msgstr "Aide"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:595
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1837
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1838
 msgid ""
 "Host document, for example a journal for an article, or a book for a book "
 "chapter."
@@ -1007,12 +1007,12 @@ msgstr ""
 msgid "Hybrid"
 msgstr "Hybride"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:960
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2088
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:961
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2089
 msgid "ISBN/ISSN status should be selected in the list below."
 msgstr "Le statut de l'ISBN/ISSN doit être sélectionné dans la liste."
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1464
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1465
 msgid "Identified by"
 msgstr "Identifiant"
 
@@ -1023,8 +1023,8 @@ msgstr "Identifiant"
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:17
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:396
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:679
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:771
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1899
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:772
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1900
 #: sonar/modules/organisations/jsonschemas/organisations/organisation-v1.0.0.json:13
 #: sonar/modules/subdivisions/jsonschemas/subdivisions/subdivision-v1.0.0.json:13
 #: sonar/modules/users/jsonschemas/users/user-v1.0.0.json:13
@@ -1040,8 +1040,8 @@ msgstr "Identifiant"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:393
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:675
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:767
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1895
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:768
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1896
 #: sonar/modules/documents/templates/documents/record.html:432
 msgid "Identifiers"
 msgstr "Identifiants"
@@ -1110,7 +1110,7 @@ msgstr "Est une organisation dédiée"
 msgid "Is shared"
 msgstr "Apparaît dans le portail partagé"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1807
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1808
 msgid "Issue"
 msgstr "Numéro"
 
@@ -1127,7 +1127,7 @@ msgid "JSON schema for statistics."
 msgstr "Schéma JSON des statistiques."
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:899
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1344
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1345
 #: sonar/modules/documents/views.py:272
 msgid "Jury note"
 msgstr "Note du jury"
@@ -1150,9 +1150,9 @@ msgstr "Mots-clés"
 #: sonar/modules/collections/jsonschemas/collections/collection-v1.0.0.json:170
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:72
 #: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:70
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:528
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1005
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1393
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:529
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1006
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1394
 #: sonar/modules/organisations/jsonschemas/organisations/organisation-v1.0.0.json:247
 #: sonar/modules/organisations/jsonschemas/organisations/organisation-v1.0.0.json:298
 #: sonar/modules/organisations/jsonschemas/organisations/organisation-v1.0.0.json:349
@@ -1167,12 +1167,12 @@ msgid "Labels"
 msgstr "Labels"
 
 #: sonar/jsonschemas/common/language-v1.0.0.json:2
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:370
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:371
 #: sonar/modules/documents/templates/documents/record.html:270
 msgid "Language"
 msgstr "Langue"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:366
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:367
 msgid "Languages"
 msgstr "Langues"
 
@@ -1227,7 +1227,7 @@ msgstr "Liste des logs."
 
 #: sonar/modules/documents/templates/documents/_citation.html:19
 msgid "Loading…"
-msgstr "Chargement en cours…"
+msgstr "Chargement…"
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:973
 msgid "Locality (Valais)"
@@ -1241,7 +1241,7 @@ msgstr "Log"
 #: sonar/theme/templates/sonar/accounts/forgot_password.html:31
 #: sonar/theme/templates/sonar/accounts/login.html:19
 #: sonar/theme/templates/sonar/accounts/reset_password.html:31
-#: sonar/theme/templates/sonar/accounts/signup.html:47
+#: sonar/theme/templates/sonar/accounts/signup.html:49
 #: sonar/theme/templates/sonar/partial/navbar.html:52
 #: sonar/theme/templates/sonar/partial/navbar.html:53
 msgid "Log in"
@@ -1256,7 +1256,7 @@ msgstr "Se connecter à votre compte"
 msgid "Log in with %(type)s"
 msgstr "S'identifier avec %(type)s"
 
-#: sonar/theme/templates/sonar/accounts/login.html:32
+#: sonar/theme/templates/sonar/accounts/login.html:33
 msgid "Log in with SWITCHaai"
 msgstr "S'identifier avec SWITCHaai"
 
@@ -1294,13 +1294,13 @@ msgstr "MLA (9e édition)"
 msgid "Main team"
 msgstr "Équipe principale"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:303
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:304
 msgid "Main title"
 msgstr "Titre"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:299
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:300
 msgid "Main titles"
-msgstr "Titres principaux"
+msgstr "Titres"
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:926
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:936
@@ -1319,7 +1319,7 @@ msgstr "Master of Advanced Studies"
 msgid "Mediator"
 msgstr "Médiateur·trice"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1655
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1656
 msgid "Meeting"
 msgstr "Conférence"
 
@@ -1333,7 +1333,8 @@ msgstr "Type MIME"
 
 #: sonar/theme/templates/sonar/partial/test_info.html:13
 msgid "More test logins and documentation are available on the"
-msgstr "Plus de logins test et la documentation sont disponibles dans la"
+msgstr ""
+"D'autres identifiants de test et la documentation sont disponibles sur la"
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:392
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:603
@@ -1362,9 +1363,9 @@ msgid "No full-text"
 msgstr "Pas de texte intégral"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1020
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:712
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:911
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2038
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:713
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:912
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2039
 msgid "Note"
 msgstr "Note"
 
@@ -1377,27 +1378,27 @@ msgstr ""
 "peuvent être supprimées ponctuellement, pour des raisons opérationnelles."
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1016
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:708
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:709
 #: sonar/modules/documents/templates/documents/record.html:360
 msgid "Notes"
 msgstr "Notes"
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:821
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:615
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1720
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1721
 msgid "Number"
 msgstr "Numéro"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1040
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:690
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:691
 msgid "Numbering"
 msgstr "Numérotation"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:220
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:221
 msgid "OAI-PMH record identifier."
 msgstr "Identifiant OAI-PMH de la ressource."
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:215
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:216
 msgid "OAI-PMH specific information."
 msgstr "Informations spécifiques à OAI-PMH."
 
@@ -1428,8 +1429,8 @@ msgstr "Statut Open Access"
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:99
 #: sonar/modules/collections/jsonschemas/collections/collection-v1.0.0.json:105
 #: sonar/modules/collections/jsonschemas/collections/collection-v1.0.0.json:109
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:241
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:245
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:242
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:246
 #: sonar/modules/organisations/jsonschemas/organisations/organisation-v1.0.0.json:5
 #: sonar/modules/subdivisions/jsonschemas/subdivisions/subdivision-v1.0.0.json:69
 #: sonar/modules/subdivisions/jsonschemas/subdivisions/subdivision-v1.0.0.json:73
@@ -1457,11 +1458,11 @@ msgstr "Les organisations sont accessibles par une URL spécifique."
 msgid "Organisation server name for dedicated."
 msgstr "Nom du serveur de l'organisation dédiée."
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:235
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:236
 msgid "Organisations"
 msgstr "Organisations"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1588
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1589
 msgid "Organization"
 msgstr "Organisation"
 
@@ -1475,12 +1476,12 @@ msgid "Other (free field)"
 msgstr "Autre (champ libre)"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:972
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:631
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:632
 msgid "Other Material Characteristics"
 msgstr "Autres caractéristiques matérielles"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:973
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:632
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:633
 msgid ""
 "Other Material Characteristics, i.e. illustrations, black and white, or "
 "coloured."
@@ -1493,17 +1494,17 @@ msgid "Other canton (Switzerland)"
 msgstr "Autre canton (Suisse)"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:744
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1059
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1060
 #: sonar/modules/documents/templates/documents/record.html:334
 msgid "Other electronic version"
 msgstr "Autre version électronique"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:741
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1055
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1056
 msgid "Other electronic versions"
 msgstr "Autres versions électroniques"
 
-#: sonar/modules/documents/templates/documents/record.html:459
+#: sonar/modules/documents/templates/documents/record.html:458
 msgid "Other files"
 msgstr "Autres fichiers"
 
@@ -1525,7 +1526,7 @@ msgid "PID type"
 msgstr "Type de PID"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:630
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1819
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1820
 msgid "Pages"
 msgstr "Pages"
 
@@ -1545,7 +1546,7 @@ msgstr "Innovation pédagogique et technologique"
 msgid "Period"
 msgstr "Période"
 
-#: sonar/modules/documents/templates/documents/record.html:449
+#: sonar/modules/documents/templates/documents/record.html:448
 msgid "Persistent URL"
 msgstr "URL persistante"
 
@@ -1558,7 +1559,7 @@ msgstr "Identifiant pérenne"
 msgid "Persistent identifier of the user."
 msgstr "Identifiant persistant de l'utilisateur."
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1422
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1423
 msgid "Person"
 msgstr "Personne"
 
@@ -1570,7 +1571,7 @@ msgstr "Numéro de téléphone"
 msgid "Phone number with the international prefix, without spaces."
 msgstr "Numéro de téléphone avec l'indicatif international, sans espaces."
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1696
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1697
 msgid "Place"
 msgstr "Lieu"
 
@@ -1598,7 +1599,7 @@ msgstr "Position du fichier, le premier de la liste est le fichier principal."
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:509
 msgid "Post-doctorate supported by the HEP-VS"
-msgstr "Post doctorat soutenu par la HEP-VS"
+msgstr "Postdoctorat soutenu par la HEP-VS"
 
 #: sonar/modules/users/jsonschemas/users/user-v1.0.0.json:82
 msgid "Postal code"
@@ -1612,15 +1613,15 @@ msgstr "Propulsé par"
 msgid "Practitioner-trainer"
 msgstr "Praticien·ne formateur·trice"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1445
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1611
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1678
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1446
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1612
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1679
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:180
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:329
 msgid "Preferred name"
 msgstr "Nom privilégié"
 
-#: sonar/modules/documents/templates/documents/record.html:506
+#: sonar/modules/documents/templates/documents/record.html:505
 #: sonar/theme/templates/sonar/preview/base.html:8
 msgid "Preview"
 msgstr "Aperçu"
@@ -1667,11 +1668,11 @@ msgstr "Statut du projet"
 msgid "Project summary"
 msgstr "Résumé du projet"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:457
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:458
 msgid "Provision activities"
 msgstr "Production, publication, diffusion, distribution, fabrication"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:461
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:462
 msgid "Provision activity"
 msgstr "Production, publication, diffusion, distribution, fabrication"
 
@@ -1681,7 +1682,7 @@ msgstr "Psychologue"
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:791
 msgid "Psychomotrician"
-msgstr "Pychomotricien·ne"
+msgstr "Psychomotricien·ne"
 
 #: sonar/jsonschemas/common/masked-v1.0.0.json:19
 msgid "Public"
@@ -1697,12 +1698,12 @@ msgstr "Fondation publique"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:753
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1131
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1092
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1160
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1093
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1161
 msgid "Public note"
 msgstr "Note publique"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1842
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1843
 msgid "Publication"
 msgstr "Publication"
 
@@ -1715,7 +1716,7 @@ msgid "Publication statement"
 msgstr "Mention de publication"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:670
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1853
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1854
 msgid ""
 "Publication statement of the host document if it is a book, for example \\"
 msgstr ""
@@ -1730,8 +1731,8 @@ msgstr "Publié dans"
 msgid "Publisher"
 msgstr "Éditeur"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:923
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2050
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:924
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2051
 msgid "Qualifier"
 msgstr "Qualificatif"
 
@@ -1750,26 +1751,26 @@ msgstr "Validation de la ressource"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1114
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1117
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1122
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1126
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1123
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1127
 #: sonar/modules/documents/templates/documents/record.html:339
 msgid "Related to"
 msgstr "Lié à"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1118
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1127
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1128
 msgid "Relationship with a document, dataset, etc."
 msgstr "Lien à un document, un set de données, etc."
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:4
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1287
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2158
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2159
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:4
 msgid "Research project"
 msgstr "Projet de recherche"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1283
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2154
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2155
 #: sonar/modules/documents/templates/documents/record.html:210
 msgid "Research projects"
 msgstr "Projets de recherche"
@@ -1786,7 +1787,7 @@ msgid "Reset my password"
 msgstr "Réinitialiser mon mot de passe"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:997
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:428
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:429
 msgid "Responsibility"
 msgstr "Mention de responsabilité"
 
@@ -1799,13 +1800,13 @@ msgid "Rights reserved"
 msgstr "Droits réservés"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1212
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2375
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2376
 #: sonar/modules/users/jsonschemas/users/user-v1.0.0.json:126
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:197
 msgid "Role"
 msgstr "Rôle"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2369
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2370
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:193
 msgid "Roles"
 msgstr "Rôles"
@@ -1822,7 +1823,7 @@ msgstr "Dépôt SONAR v1.0.0"
 msgid "SONAR logo"
 msgstr "Logo de SONAR"
 
-#: sonar/config.py:285
+#: sonar/config.py:273
 msgid "SONAR password reset"
 msgstr "Réinitialisation du mot de passe SONAR"
 
@@ -1890,12 +1891,12 @@ msgstr ""
 "Sélectionner une subdivision (département, institut, faculté, autre) si "
 "cette publication en fait partie dans votre organisation."
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:682
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:683
 msgid "Serie"
 msgstr "Collection"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1026
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:675
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:676
 msgid "Series"
 msgstr "Collection"
 
@@ -1904,7 +1905,7 @@ msgid "Series statement"
 msgstr "Mention de collection"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1027
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:676
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:677
 msgid "Series the resource belongs to."
 msgstr "Collection à laquelle appartient la ressource."
 
@@ -1915,22 +1916,22 @@ msgstr "Nom du serveur (sans http)"
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:775
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1153
 #: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:107
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1078
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1146
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1079
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1147
 msgid "Should be a valid URL format."
 msgstr "Doit être un format d'URL valide."
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:104
 #: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:191
 msgid "Should be in the following format: 2022-12-31 (YYYY-MM-DD)."
-msgstr "Doit être au format suivant : 2022-12-31 (AAAA-MM-JJ)."
+msgstr "La date doit être au format suivant : 2022-12-31 (AAAA-MM-JJ)."
 
 #: sonar/modules/documents/templates/documents/record.html:114
 msgid "Show more"
-msgstr "Montrer plus"
+msgstr "Afficher plus"
 
 #: sonar/theme/templates/sonar/accounts/forgot_password.html:33
-#: sonar/theme/templates/sonar/accounts/login.html:42
+#: sonar/theme/templates/sonar/accounts/login.html:44
 #: sonar/theme/templates/sonar/accounts/reset_password.html:33
 #: sonar/theme/templates/sonar/accounts/signup.html:28
 #: sonar/theme/templates/sonar/oauth/signup.html:29
@@ -1979,10 +1980,10 @@ msgstr ""
 
 #: sonar/jsonschemas/common/identifiedby-v1.0.0.json:32
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:553
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:940
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1028
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1493
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2068
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:941
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1029
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1494
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2069
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:127
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:264
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:368
@@ -1999,12 +2000,12 @@ msgstr "Enseignant·e spécialisé·e"
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:69
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1342
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1847
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1848
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:68
 msgid "Start date"
 msgstr "Date de début"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:567
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:568
 msgid "Start date of publication"
 msgstr "Date 1"
 
@@ -2028,8 +2029,8 @@ msgstr "État du Valais, autre service"
 msgid "State of Valais, parastatal institution"
 msgstr "État du Valais, institution paraétatique"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:495
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1852
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:496
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1853
 msgid "Statement"
 msgstr "Mention"
 
@@ -2037,7 +2038,7 @@ msgstr "Mention"
 msgid "Statement date"
 msgstr "Date de la mention"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:491
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:492
 msgid "Statements"
 msgstr "Mentions"
 
@@ -2045,7 +2046,7 @@ msgstr "Mentions"
 msgid "Statistic"
 msgstr "Statistique"
 
-#: sonar/modules/documents/templates/documents/record.html:481
+#: sonar/modules/documents/templates/documents/record.html:480
 #: sonar/modules/stats/jsonschemas/stats/stat-v1.0.0.json:21
 msgid "Statistics"
 msgstr "Statistiques"
@@ -2062,8 +2063,8 @@ msgstr "Statistiques pour"
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:39
 #: sonar/jsonschemas/common/validation-v1.0.0.json:85
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:148
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:953
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2081
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:954
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2082
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:39
 msgid "Status"
 msgstr "Statut"
@@ -2093,25 +2094,25 @@ msgid "Student in training"
 msgstr "Étudiant·e en formation"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1407
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2292
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2293
 #: sonar/modules/users/jsonschemas/users/user-v1.0.0.json:160
 msgid "Subdivision"
 msgstr "Subdivision"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1403
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2288
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2289
 #: sonar/modules/subdivisions/jsonschemas/subdivisions/subdivision-v1.0.0.json:4
 msgid "Subdivisions"
 msgstr "Subdivisions"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:858
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1000
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1017
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1001
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1018
 msgid "Subject"
 msgstr "Sujet"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:855
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:996
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:997
 msgid "Subjects"
 msgstr "Sujets"
 
@@ -2120,11 +2121,11 @@ msgid "Submitted to"
 msgstr "Soumis à"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:322
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:327
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:328
 msgid "Subtitle"
 msgstr "Complément de titre"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:323
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:324
 msgid "Subtitles"
 msgstr "Compléments de titre"
 
@@ -2144,7 +2145,7 @@ msgstr "Swiss Open Access Repository"
 msgid "Swissuniversities"
 msgstr "Swissuniversities"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2062
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2063
 msgid "Terms of acquisition"
 msgstr "Conditions d'acquisition"
 
@@ -2212,15 +2213,15 @@ msgstr ""
 msgid "This project promotes pedagogical or technological innovation"
 msgstr "Ce projet favorise l'innovation pédagogique ou technologique"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:236
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:237
 msgid ""
 "This property should only be changed in test environments. In production, it "
 "can have undesired effects, such as invalidating existing persistent "
 "identifiers (ARK)."
 msgstr ""
 "Cette propriété ne devrait être modifiée que dans les environnements de "
-"test. Dans la production, il peut avoir des effets indésirables, comme "
-"l'annulation des identifiants persistants existants (ARK)."
+"test. En production, elle peut avoir des effets indésirables, comme "
+"l'invalidation des identifiants pérennes existants (ARK)."
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:931
 msgid "This research is linked to a mandate"
@@ -2230,9 +2231,9 @@ msgstr "Cette recherche est liée à un mandat"
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:309
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:332
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1035
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:281
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:685
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1836
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:282
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:686
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1837
 msgid "Title"
 msgstr "Titre"
 
@@ -2240,7 +2241,7 @@ msgstr "Titre"
 msgid "Title in other language"
 msgstr "Titre dans une autre langue"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:277
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:278
 msgid "Titles"
 msgstr "Titres"
 
@@ -2249,11 +2250,7 @@ msgid ""
 "To be able to deposit publications, you must be registered against a SONAR "
 "institution. For now, your account does not provide additional features, but "
 "in the future you will be able to create document lists and save requests."
-msgstr ""
-"Pour pouvoir déposer des publications, vous devez être inscrit(e) auprès "
-"d'une institution SONAR. Pour l'instant, votre compte ne propose pas de "
-"fonctionnalités supplémentaires, mais à l'avenir vous aurez la possibilité "
-"de créer des listes de documents et de sauvegarder des demandes."
+msgstr "...de créer des listes de documents et de sauvegarder des recherches."
 
 #: sonar/dedicated/hepvs/projects/jsonschemas/hepvs/projects/project-v1.0.0.json:759
 msgid "Trainer"
@@ -2273,18 +2270,18 @@ msgstr "Test de traduction"
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:402
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:684
 #: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:75
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:286
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:375
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:466
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:499
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:776
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1243
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1275
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1432
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1469
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1598
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1665
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1904
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:287
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:376
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:467
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:500
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:777
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1244
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1276
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1433
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1470
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1599
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1666
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1905
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:103
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:244
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:348
@@ -2302,8 +2299,8 @@ msgstr "Type du fichier"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:765
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1143
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1069
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1137
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1070
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1138
 msgid "URL"
 msgstr "URL"
 
@@ -2317,9 +2314,9 @@ msgstr "UUID de l’objet ObjectVersion."
 
 #: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:31
 msgid "UUID of the bucket the tile is assigned to."
-msgstr "UUID du bucket à laquelle est assignée la tuile."
+msgstr "UUID du bucket auquel est assignée la tuile."
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1385
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1386
 msgid "Usage and access policy"
 msgstr "Condition d'usage et d'accès"
 
@@ -2335,7 +2332,7 @@ msgstr "Condition d'usage et d'accès"
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:448
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:453
 msgid "User"
-msgstr "utilisateur"
+msgstr "Utilisateur"
 
 #: sonar/modules/users/jsonschemas/users/user-v1.0.0.json:5
 msgid "User Profile"
@@ -2360,16 +2357,16 @@ msgstr "Validation"
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:713
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:987
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1001
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:308
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:332
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:418
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:432
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:535
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:734
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:906
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1013
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1506
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2033
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:309
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:333
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:419
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:433
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:536
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:735
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:907
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1014
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1507
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2034
 #: sonar/modules/organisations/jsonschemas/organisations/organisation-v1.0.0.json:52
 #: sonar/modules/organisations/jsonschemas/organisations/organisation-v1.0.0.json:105
 #: sonar/modules/organisations/jsonschemas/organisations/organisation-v1.0.0.json:252
@@ -2406,7 +2403,7 @@ msgid "Visible facets in the public interface for documents"
 msgstr "Facettes visibles dans l'interface publique pour les documents"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:600
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1795
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1796
 msgid "Volume"
 msgstr "Volume"
 
@@ -2452,11 +2449,11 @@ msgid "Why?"
 msgstr "Pourquoi ?"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:642
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1783
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1784
 msgid "Year"
 msgstr "Année"
 
-#: sonar/config.py:286
+#: sonar/config.py:274
 msgid "Your SONAR password has been reset"
 msgstr "Votre mot de passe SONAR a été réinitialisé"
 
@@ -2489,47 +2486,47 @@ msgstr "auteur"
 msgid "benefits"
 msgstr "bénéfices"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:515
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:516
 msgid "bf:Agent"
 msgstr "agent"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:451
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:809
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1936
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:810
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1937
 msgid "bf:AudioIssueNumber"
 msgstr "Référence de l'éditeur (documents audio)"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1270
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1271
 msgid "bf:ClassificationDdc"
-msgstr "Classification CDD"
+msgstr "Classification décimale de Dewey (CDD)"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1238
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1239
 msgid "bf:ClassificationUdc"
-msgstr "Classification CDU"
+msgstr "Classification décimale universelle (CDU)"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:436
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:813
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1940
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:814
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1941
 msgid "bf:Doi"
 msgstr "DOI"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:455
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:817
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1944
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:818
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1945
 msgid "bf:Ean"
 msgstr "EAN"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:459
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:821
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1948
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:822
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1949
 msgid "bf:Gtin14Number"
 msgstr "GTIN-14"
 
 #: sonar/jsonschemas/common/identifiedby-v1.0.0.json:19
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:463
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:825
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1480
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1952
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:826
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1481
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1953
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:114
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:253
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:357
@@ -2537,121 +2534,121 @@ msgid "bf:Identifier"
 msgstr "Identifiant"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:467
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:829
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1956
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:830
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1957
 msgid "bf:Isan"
 msgstr "ISAN"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:446
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:833
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1960
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:834
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1961
 msgid "bf:Isbn"
 msgstr "ISBN"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:471
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:837
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1964
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:838
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1965
 msgid "bf:Ismn"
 msgstr "ISMN"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:475
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:841
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1968
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:842
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1969
 msgid "bf:Isrc"
 msgstr "ISRC"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:479
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:845
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1972
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:846
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1973
 msgid "bf:Issn"
 msgstr "ISSN"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:483
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:849
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1976
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:850
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1977
 msgid "bf:IssnL"
 msgstr "ISSN-L"
 
 #: sonar/jsonschemas/common/identifiedby-v1.0.0.json:23
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:487
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:853
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1484
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1980
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:854
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1485
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1981
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:118
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:257
 #: sonar/resources/projects/jsonschemas/projects/project-v1.0.0.json:361
 msgid "bf:Local"
 msgstr "Identifiant local"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:482
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:483
 msgid "bf:Manufacture"
 msgstr "Fabrication"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:491
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:857
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1984
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:858
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1985
 msgid "bf:MatrixNumber"
 msgstr "Numéro de matrice (sons)"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:495
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:861
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1988
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:862
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1989
 msgid "bf:MusicDistributorNumber"
 msgstr "Référence du distributeur (musique)"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:499
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:865
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1992
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:866
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1993
 msgid "bf:MusicPlate"
 msgstr "Cotage (partitions)"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:503
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:869
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1996
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:870
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1997
 msgid "bf:MusicPublisherNumber"
 msgstr "Autre référence de l'éditeur (musique)"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:511
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:512
 msgid "bf:Place"
 msgstr "Lieu"
 
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:478
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:479
 msgid "bf:Publication"
 msgstr "Publication"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:507
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:873
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2000
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:874
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2001
 msgid "bf:PublisherNumber"
 msgstr "Numéro de l'éditeur"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:527
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:893
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2020
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:894
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2021
 msgid "bf:ReportNumber"
 msgstr "Numéro de rapport"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:531
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:897
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2024
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:898
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2025
 msgid "bf:Strn"
 msgstr "STRN"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:511
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:877
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2004
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:878
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2005
 msgid "bf:Upc"
 msgstr "UPC"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:515
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:881
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2008
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:882
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2009
 msgid "bf:Urn"
 msgstr "URN"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:519
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:885
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2012
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:886
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2013
 msgid "bf:VideoRecordingNumber"
 msgstr "Numéro d'enregistrement vidéo"
 
@@ -2998,7 +2995,7 @@ msgstr "Histoire médiévale et moderne"
 
 #: sonar/jsonschemas/common/classification-v1.0.0.json:100
 msgid "classification_root_1"
-msgstr "Médecine, technologie, sciences de l'ingénieur, informatique"
+msgstr "Médecine, technologie, sciences de l'ingénieur"
 
 #: sonar/jsonschemas/common/classification-v1.0.0.json:217
 msgid "classification_root_2"
@@ -3029,32 +3026,32 @@ msgid "collection"
 msgstr "collection"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1228
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2392
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2393
 msgid "contribution_role_cre"
 msgstr "Auteur / créateur"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1232
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2396
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2397
 msgid "contribution_role_ctb"
 msgstr "Contributeur"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1240
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2404
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2405
 msgid "contribution_role_dgc"
 msgstr "Membre du jury"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1244
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2408
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2409
 msgid "contribution_role_dgs"
 msgstr "Superviseur académique"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1236
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2400
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2401
 msgid "contribution_role_edt"
 msgstr "Éditeur intellectuel"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1248
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2412
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2413
 msgid "contribution_role_prt"
 msgstr "Imprimeur"
 
@@ -3063,7 +3060,7 @@ msgstr "Imprimeur"
 msgid "contribution_role_{role}"
 msgstr "contribution_role_{role}"
 
-#: sonar/config.py:710
+#: sonar/config.py:698
 msgid "contributor"
 msgstr "Contributeur"
 
@@ -3341,7 +3338,7 @@ msgstr "numéro du financement"
 
 #: sonar/translations/manual_translations.txt:24
 msgid "funding_funder_type"
-msgstr "type de financement"
+msgstr "type d'agence de financement"
 
 #: sonar/translations/manual_translations.txt:27
 msgid "funding_fundingReceived"
@@ -3377,8 +3374,8 @@ msgstr "mots-clés"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:804
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1422
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1208
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2306
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:1209
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2307
 #: sonar/modules/users/jsonschemas/users/user-v1.0.0.json:174
 msgid "label"
 msgstr "label"
@@ -3677,7 +3674,7 @@ msgstr "cebuano"
 
 #: sonar/jsonschemas/common/language-v1.0.0.json:812
 msgid "lang_cel"
-msgstr "celtique, autres langues"
+msgstr "celtiques, autres langues"
 
 #: sonar/jsonschemas/common/language-v1.0.0.json:816
 msgid "lang_cha"
@@ -3737,7 +3734,7 @@ msgstr "cheyenne"
 
 #: sonar/jsonschemas/common/language-v1.0.0.json:872
 msgid "lang_cmc"
-msgstr "chamic"
+msgstr "chames, langues"
 
 #: sonar/jsonschemas/common/language-v1.0.0.json:876
 msgid "lang_cnr"
@@ -3926,7 +3923,7 @@ msgstr "finnois"
 
 #: sonar/jsonschemas/common/language-v1.0.0.json:1056
 msgid "lang_fiu"
-msgstr "finno-ougriennnes, autres langues"
+msgstr "finno-ougriennes, autres langues"
 
 #: sonar/jsonschemas/common/language-v1.0.0.json:1060
 msgid "lang_fon"
@@ -4020,7 +4017,7 @@ msgstr "moyen haut-allemand"
 
 #: sonar/jsonschemas/common/language-v1.0.0.json:1140
 msgid "lang_goh"
-msgstr "ancien haut allemand"
+msgstr "ancien haut-allemand"
 
 #: sonar/jsonschemas/common/language-v1.0.0.json:1144
 msgid "lang_gon"
@@ -4629,7 +4626,7 @@ msgstr "niha"
 
 #: sonar/jsonschemas/common/language-v1.0.0.json:1744
 msgid "lang_nic"
-msgstr "nigéro-congolaises,langues"
+msgstr "nigéro-congolaises, langues"
 
 #: sonar/jsonschemas/common/language-v1.0.0.json:1748
 msgid "lang_niu"
@@ -5337,7 +5334,7 @@ msgid "mainTeam"
 msgstr "équipe principale"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:1307
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2171
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2172
 msgid "name"
 msgstr "nom"
 
@@ -5353,7 +5350,7 @@ msgstr "autres fichiers"
 msgid "p."
 msgstr "p."
 
-#: sonar/config.py:707
+#: sonar/config.py:695
 msgid "pid"
 msgstr "pid"
 
@@ -5383,7 +5380,7 @@ msgstr "lié à un mandat"
 
 #: sonar/translations/manual_translations.txt:35
 msgid "relatedToMandate_name"
-msgstr "nom du mandant"
+msgstr "nom du mandat"
 
 #: sonar/modules/users/jsonschemas/users/user-v1.0.0.json:139
 msgid "role_admin"
@@ -5417,7 +5414,7 @@ msgstr "équipe secondaire"
 msgid "startDate"
 msgstr "date de début"
 
-#: sonar/config.py:708
+#: sonar/config.py:696
 msgid "status"
 msgstr "statut"
 
@@ -5438,12 +5435,12 @@ msgid "supported by"
 msgstr "avec le soutien de"
 
 #: sonar/modules/deposits/jsonschemas/deposits/deposit-v1.0.0.json:523
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:889
-#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2016
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:890
+#: sonar/modules/documents/jsonschemas/documents/document-v1.0.0.json:2017
 msgid "uri"
 msgstr "URI"
 
-#: sonar/config.py:709
+#: sonar/config.py:697
 msgid "user"
 msgstr "utilisateur"
 
