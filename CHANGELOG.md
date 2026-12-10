@@ -2,6 +2,90 @@
 
 <!-- version list -->
 
+## v1.14.0 (2026-12-10)
+
+### Bug Fixes
+
+- Index files of more than 2 GiB
+  ([`6d10171`](https://github.com/rero/sonar/commit/6d10171d6b5a5d1957246c5cc49a60f07fb6ff17))
+
+- **api**: Scope search in dedicated portals
+  ([`708251e`](https://github.com/rero/sonar/commit/708251edc91f2834bc7a01dbbc6c49bdd189c569))
+
+- **deposits**: Stop mapping the linked document
+  ([`a61fd46`](https://github.com/rero/sonar/commit/a61fd46c4a81501f9148ffcefb7cf5e3b5430001))
+
+- **projects**: Adapt the schema wrapper to 11.1
+  ([`fb37504`](https://github.com/rero/sonar/commit/fb375049ca058c6e5256406ed8025646cf5cb057))
+
+- **tests**: Keep a run off the development stack
+  ([`77c9836`](https://github.com/rero/sonar/commit/77c98364b85790619ed52c80013af342ce8d2ee8))
+
+- **theme**: Align the styles with Optimus UI
+  ([`84d44b2`](https://github.com/rero/sonar/commit/84d44b25e400681a4a00863ec96c0c8ffd86c77e))
+
+### Build System
+
+- Bump vulnerable dependencies
+  ([`cc8b01b`](https://github.com/rero/sonar/commit/cc8b01b48bcbd254328d875f8b831aba5881e8a2))
+
+- Replace uWSGI by Granian
+  ([`6cfab21`](https://github.com/rero/sonar/commit/6cfab21ba4b2341c083617ad72e0beedf01baf70))
+
+- **deps**: Update Python and GH dependencies
+  ([`864cde3`](https://github.com/rero/sonar/commit/864cde3d53e90141241eb94bb608412e9813b500))
+
+- **deps**: Update the Python dependencies
+  ([`6efacc5`](https://github.com/rero/sonar/commit/6efacc500a1052b615465f41d465a7ca181586d8))
+
+- **docker**: Drop Dockerfile.base
+  ([`60fc0c9`](https://github.com/rero/sonar/commit/60fc0c9b25c0a32c1a4dc119da2c61c8b72fc16d))
+
+- **docker**: Drop the bash -c entrypoint
+  ([`62b5921`](https://github.com/rero/sonar/commit/62b5921d0dd7b352897e4723bab3f0f7a5d6dd28))
+
+- **docker**: Simplify the compose setup
+  ([`5cf459c`](https://github.com/rero/sonar/commit/5cf459c2b0ac6986d54875199a6a7430451a646e))
+
+### Chores
+
+- Migrate to OpenSearch 3
+  ([`a1a629b`](https://github.com/rero/sonar/commit/a1a629b9fcb0a5bfee120a38266c4fed9fcdf965))
+
+- Update dependencies
+  ([`653decf`](https://github.com/rero/sonar/commit/653decf0f435b02a25f47a441a28e3a19ce07cc8))
+
+- **docker**: Remove the unused full compose file
+  ([`e27f51b`](https://github.com/rero/sonar/commit/e27f51bbd7f8e43001f273136af35b6ff705b63e))
+
+- **fixtures**: Point the orgs servers to `.dev`
+  ([`043aa7d`](https://github.com/rero/sonar/commit/043aa7dc90f35ef51b02a2286048c33aa0b652e4))
+
+### Continuous Integration
+
+- Adapt the workflows to Ubuntu 26.04 runners
+  ([`fd96270`](https://github.com/rero/sonar/commit/fd9627069494f6a6e9cfc514efa624e26ec22865))
+
+- Bump actions/create-github-app-token from 3.2.0 to 3.3.0
+  ([`1eaf420`](https://github.com/rero/sonar/commit/1eaf4207a2a9f2237385ac63ab64d6f33d7921bc))
+
+- Bump astral-sh/setup-uv from 10.0.1 to 10.3.3
+  ([`676838a`](https://github.com/rero/sonar/commit/676838a4843c2ce6f551d73911af9cf20b429c68))
+
+- Split dev and deploy tests
+  ([`a3af0d9`](https://github.com/rero/sonar/commit/a3af0d9f350f51e1970eade6b22ed219af00d8da))
+
+### Features
+
+- Bump sonar-ui to v22.0.0
+  ([`6408c07`](https://github.com/rero/sonar/commit/6408c072aaaf3f61c69eb77cb08c215cc0316670))
+
+### Refactoring
+
+- **api**: Serve hits.total as an integer
+  ([`3838544`](https://github.com/rero/sonar/commit/38385445fc0096f923f67dd66678eea6920ca12a))
+
+
 ## v1.13.2 (2026-10-28)
 
 ### Bug Fixes
