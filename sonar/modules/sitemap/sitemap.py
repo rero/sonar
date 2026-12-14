@@ -21,7 +21,7 @@ def sitemap_generate(server_name, size=10000):
     :param: size: size of the set of sitemarp urls.
     """
     # Find Organisation by server name and set view and server name
-    search = DocumentSearch()
+    search = DocumentSearch().exclude("terms", masked=["masked_for_all", "masked_for_external_ips"])
     if org_pid := OrganisationSearch().get_organisation_pid_by_server_name(server_name):
         search = search.filter("term", organisation__pid=org_pid)
     else:

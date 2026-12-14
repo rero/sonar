@@ -8,11 +8,13 @@ import shutil
 import xml.etree.ElementTree as ET
 from datetime import date
 
+import pytest
+
 from sonar.modules.documents.api import DocumentRecord
 from sonar.modules.sitemap.sitemap import sitemap_generate
 
 
-def test_sitemap(app, db, organisation, document):
+def test_sitemap(app, db, organisation, document, search_clear):
     """Test sitemap generator."""
     # Set current directory on static_folder config
     path = os.path.join(os.path.dirname(os.path.realpath(__file__)), "sitemap")
@@ -78,3 +80,21 @@ def test_sitemap(app, db, organisation, document):
     # Remove folder after test
     if os.path.isdir(path):
         shutil.rmtree(path, ignore_errors=True)
+
+
+@pytest.mark.parametrize(
+    ("masked", "exposed"),
+    [("not_masked", True), ("masked_for_all", False), ("masked_for_external_ips", False)],
+)
+def test_sitemap_masked_document(app, db, monkeypatch, tmp_path, document, masked, exposed, search_clear):
+    """Test that the sitemap lists no masked document."""
+    monkeypatch.setitem(app.config, "SONAR_APP_SITEMAP_FOLDER_PATH", str(tmp_path))
+    document["masked"] = masked
+    document.commit()
+    db.session.commit()
+    document.reindex()
+
+    sitemap_generate("org.domain.com", 10)
+
+    # No sitemap is generated when there is no document to list.
+    assert (tmp_path / "sitemap.xml").is_file() is exposed

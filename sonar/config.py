@@ -932,6 +932,8 @@ OAISERVER_METADATA_FORMATS = {
 }
 #: Number of records to return per page in OAI-PMH results.
 OAISERVER_PAGE_SIZE = 100
+#: Search class, which excludes the masked documents.
+OAISERVER_SEARCH_CLS = "sonar.modules.documents.oaipmh_utils:DocumentOAIServerSearch"
 #: OAI ID fetcher function.
 OAISERVER_GETRECORD_FETCHER = "sonar.modules.documents.oaipmh_utils:getrecord_fetcher"
 #: Record retrieval class.
