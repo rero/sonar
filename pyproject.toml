@@ -268,8 +268,8 @@ setup = {cmd = "./scripts/setup", help = "Runs setup"}
 format =  {cmd = "ruff format .", help = "Formats all files"}
 lint = {cmd = "ruff check sonar tests", help = "Checks linting"}
 run_tests = {cmd = "./scripts/test", help = "Runs all tests"}
-test_services_down = {cmd = "docker compose --env-file .env.test down --volumes", help = "Removes the services of the tests and their data"}
-test_services_up = {cmd = "docker compose --env-file .env.test up -d", help = "Starts the services of the tests, on the standard ports"}
+test_services_down = {cmd = "docker compose --project-name sonar-test --env-file .env.test down --volumes", help = "Removes the services of the tests and their data"}
+test_services_up = {cmd = "docker compose --project-name sonar-test --env-file .env.test up -d", help = "Starts the services of the tests, on the standard ports"}
 tests = {cmd = "pytest", help = "pytest"}
 tests_debug = {cmd = "./scripts/pytest -s --v --no-cov", help = "pytest -s --v --no-cov"}
 
