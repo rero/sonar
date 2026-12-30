@@ -63,6 +63,9 @@ add_exceptions "CVE-2025-71176"
 # pillow 13.0.0  CVE-2026-137940 (GHSA-rr9w-vmjp-9cg9), no fixed version:
 # crash in the ImageMath divisions, which no dependency uses.
 add_exceptions "CVE-2026-137940"
+# bleach 6.4.0   GHSA-g75f-g53v-794x, no fixed version:
+# CPU exhaustion in linkify(parse_email=True), which no dependency uses.
+add_exceptions "GHSA-g75f-g53v-794x"
 PIPAPI_PYTHON_LOCATION=$(which python) pip-audit ${pip_audit_exceptions}
 
 
