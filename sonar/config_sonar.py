@@ -3,9 +3,9 @@
 
 """Specific configuration SONAR."""
 
-SONAR_APP_SERVER_NAME = "localhost:5000"
+SONAR_APP_SERVER_NAME = "localhost:5080"
 
-SONAR_APP_ANGULAR_URL = "https://localhost:5000/manage/"
+SONAR_APP_ANGULAR_URL = "https://localhost:5080/manage/"
 """Link to angular integrated app root."""
 
 SONAR_APP_PRODUCTION_STATE = False
@@ -556,7 +556,7 @@ SONAR_APP_SNL_EMAIL_TEMPLATE = "sonar/modules/documents/templates/documents/emai
 # ARK
 # ===
 
-SONAR_APP_ARK_RESOLVER = "https://localhost:5000"
+SONAR_APP_ARK_RESOLVER = "https://localhost:5080"
 """ARK resolver URL."""
 SONAR_APP_ARK_SCHEME = "ark:"
 """ARK scheme."""

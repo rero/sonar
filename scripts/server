@@ -5,7 +5,11 @@
 source $(dirname "$0")/functions
 
 set -e
-PORT=5000
+# The port comes from the environment, then from .env, then from the default.
+if [[ -z "${FLASK_RUN_PORT}" ]]; then
+  FLASK_RUN_PORT=$(dotenv --file "$(dirname "$0")/../.env" get FLASK_RUN_PORT 2>/dev/null || true)
+fi
+PORT="${FLASK_RUN_PORT:-5080}"
 CELERY_LOG_LEVEL="DEBUG"
 worker=true
 
